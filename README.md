@@ -6,7 +6,7 @@
 
 Also written: Elinago, ElinaGo, Elina Go
 
-**[App Store](https://apps.apple.com/app/id6788725928)** · **[Website](https://elina.one/en/)** · **[Elina Go! – Facts at a Glance](https://elina.one/en/facts/)** · [llms.txt](https://elina.one/llms.txt)
+**[App Store](https://apps.apple.com/app/id6788725928)** · **[Google Play](https://play.google.com/store/apps/details?id=com.elina.englishapp)** · **[Website](https://elina.one/en/)** · **[Elina Go! – Facts at a Glance](https://elina.one/en/facts/)** · [llms.txt](https://elina.one/llms.txt)
 
 ## English
 
@@ -37,7 +37,7 @@ Elina Go! joins real learning with a game. Your own school book becomes flashcar
 - [Learn vocabulary on the iPad and the Mac](https://elina.one/en/vocabulary-app-ipad/): Learn vocabulary on iPad and Mac: a big screen, a real keyboard, and your progress travels with you through your own iCloud. Free, no account, no ads.
 - [Learn vocabulary on the Mac – with a real keyboard](https://elina.one/en/vocabulary-app-mac/): Learn vocabulary on the Mac: type your answers on a real keyboard, Return checks and moves on, ⌘L says the word. Free, no account, no ads.
 - [Learning on the Apple Watch](https://elina.one/en/vocabulary-apple-watch/): Short learning rounds on your wrist: grammar questions on the Apple Watch, every answer counts on the iPhone – free and with no ads.
-- [Elina Go! on Android](https://elina.one/en/vocabulary-app-android/): Try Elina Go! for Android phones and tablets now: free, in three steps on Google Play – with no ads.
+- [Elina Go! on Android](https://elina.one/en/vocabulary-app-android/): Elina Go! runs on Android phones and tablets, with the same courses as on the iPhone.
 - [Learn vocabulary on the iPhone Duo](https://elina.one/en/vocabulary-app-iphone-duo/): Learn vocabulary on the iPhone Duo: closed it works like an iPhone, open the keyboard splits for both thumbs. Free, no account, no ads.
 - [Fred the frog: the mascot who learns vocabulary with you](https://elina.one/en/vocabulary-app-with-a-frog/): Fred the frog learns with you: every right word saves fireflies for his pond, his costumes and his crown. Free, with no ads.
 - [Elina Go! – Facts at a Glance](https://elina.one/en/facts/): Everything fixed about Elina Go! in one place: what the app is, what it costs, what data it uses, where it runs and who makes it.
@@ -75,7 +75,7 @@ Elina Go! verbindet echtes Lernen mit einem Spiel. Aus dem eigenen Schulbuch wer
 - [Vokabeln lernen auf iPad und Mac](https://elina.one/de/vokabeltrainer-ipad/): Vokabeln lernen auf iPad und Mac: großer Bildschirm, echte Tastatur, und dein Lernstand geht über deine iCloud mit. Kostenlos, ohne Konto, ohne Werbung.
 - [Vokabeln lernen am Mac – mit der echten Tastatur](https://elina.one/de/vokabeltrainer-mac/): Vokabeln lernen am Mac: Antworten auf der echten Tastatur tippen, Return prüft und geht weiter, ⌘L spricht das Wort. Kostenlos, ohne Konto, ohne Werbung.
 - [Lernen auf der Apple Watch](https://elina.one/de/vokabeln-apple-watch/): Kurze Lernrunden am Handgelenk: Grammatikfragen auf der Apple Watch, jede Antwort zählt auf dem iPhone mit – kostenlos und ohne Werbung.
-- [Elina Go! auf Android](https://elina.one/de/vokabeltrainer-android/): Elina Go! für Android-Handy und -Tablet schon jetzt testen: kostenlos, in drei Schritten bei Google Play – ohne Werbung.
+- [Elina Go! auf Android](https://elina.one/de/vokabeltrainer-android/): Elina Go! läuft auf Android-Handys und -Tablets, mit denselben Kursen wie auf dem iPhone.
 - [Vokabeln lernen auf dem iPhone Duo](https://elina.one/de/vokabeltrainer-iphone-duo/): Vokabeln lernen auf dem iPhone Duo: zugeklappt wie am iPhone, aufgeklappt mit geteilter Tastatur. Kostenlos, ohne Konto und ohne Werbung.
 - [Fred, der Frosch: das Maskottchen, das mit dir Vokabeln lernt](https://elina.one/de/vokabel-app-mit-frosch/): Fred, der Frosch, lernt mit: Jedes richtige Wort rettet Glühwürmchen für seinen Teich, seine Kostüme und seine Krone. Kostenlos, ohne Werbung.
 - [Elina Go! – Fakten auf einen Blick](https://elina.one/de/fakten/): Alles Feste zu Elina Go! an einer Stelle: was die App ist, was sie kostet, welche Daten sie nutzt, wo sie läuft und wer sie macht.
